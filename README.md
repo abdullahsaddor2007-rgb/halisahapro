@@ -16,7 +16,7 @@ A full-stack web application designed to organize local amateur football (halıs
 - **Hosting:** Netlify
 
 ## 🌐 Live Demo
-[HalısahaPro Live App](https://halisahapro1.netlify.app)
+[HalısahaPro Live App](https://halisahapro1.web.app)
 
 ## 🚀 Getting Started
 1. Clone or download the repository.
